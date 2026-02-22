@@ -357,6 +357,7 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>w5.sailing.NewCaptBoatSlot</code> : Sailing: Cost for unlocking new boat and captain slots. (lower is better).</li>
       <li><code>w5.sailing.BuyCaptainCost</code> : Sailing: Cost for hiring new captains. (lower is better).</li>
       <li><code>w5.sailing.ArtifactBonus</code> : Sailing: All artifact-provided bonuses.</li>
+      <li><code>w5.sailing.TranscendentChances</code> : Sailing: Transcendent chance (is lower is better).</li>
       </ul>
       </details>
 
@@ -380,6 +381,11 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>w5.gaming.SnailMail</code> : Gaming: Enable/disable Snail Mail automation.</li>
       <li><code>w5.gaming.PaletteLuck</code> : Gaming: Palette-related luck.</li>
       <li><code>w5.gaming.PaletteBonus</code> : Gaming: Palette-related bonuses.</li>
+      <li><code>w5.gaming.RatBitMulti</code> : Gaming: Rat bit multiplier.</li>
+      <li><code>w5.gaming.RatCrownOdds</code> : Gaming: Rat crown odds.</li>
+      <li><code>w5.gaming.RatCurrencyGain</code> : Gaming: Rat currency gain.</li>
+      <li><code>w5.gaming.RatShopCost</code> : Gaming: Rat shop cost.</li>
+      <li><code>w5.gaming.RatShopBonuses</code> : Gaming: Rat shop bonuses.</li>
       </ul>
       </details>
 
@@ -476,6 +482,11 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>w6.farming.GrowthRate</code> : Farming: Base growth rate multiplier.</li>
       <li><code>w6.farming.ExoticPurchasesAllowed</code> : Farming: Allowed exotic purchases (max 8).</li>
       <li><code>w6.farming.ExoticLVQTY</code> : Farming: Exotic level quantities.</li>
+      <li><code>w6.farming.StickerDMGmulti</code> : Farming: Sticker damage multiplier.</li>
+      <li><code>w6.farming.StickersPerRow</code> : Farming: Stickers per row.</li>
+      <li><code>w6.farming.StickerOdds</code> : Farming: Sticker odds.</li>
+      <li><code>w6.farming.AttemptMegacropGrowth</code> : Farming: Attempt megacrop growth.</li>
+      <li><code>w6.farming.StickerBonus</code> : Farming: Sticker bonus.</li>
       </ul>
       </details>
 
@@ -715,6 +726,47 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       </details>
 
 - **`w7 spelunkdepth`**: Sets current spelunk depth once (resets after use).
+- **`w7 minehead`**: Minehead cheats.
+      <details>
+      <summary>Config</summary>
+      <ul>
+      <li><code>w7.minehead.UpgCost</code> : Minehead: Upgrade costs. (lower is better).</li>
+      <li><code>w7.minehead.DailyTries</code> : Minehead: Daily tries.</li>
+      <li><code>w7.minehead.MaxHP_You</code> : Minehead: Max HP.</li>
+      <li><code>w7.minehead.BaseDMG</code> : Minehead: Base damage.</li>
+      <li><code>w7.minehead.CurrentOutgoingDMG</code> : Minehead: Outgoing damage.</li>
+      <li><code>w7.minehead.CurrencyGain</code> : Minehead: Currency gain.</li>
+      <li><code>w7.minehead.BluecrownOdds</code> : Minehead: Blue crown odds.</li>
+      <li><code>w7.minehead.JackpotOdds</code> : Minehead: Jackpot odds.</li>
+      <li><code>w7.minehead.JackpotTiles</code> : Minehead: Jackpot tiles.</li>
+      <li><code>w7.minehead.InstaRevealsTotal</code> : Minehead: Total insta reveals.</li>
+      </ul>
+      </details>
+- **`w7 research`**: Research cheats.
+      <details>
+      <summary>Config</summary>
+      <ul>
+      <li><code>w7.research.AFKgainsRatePCT</code> : Research: AFK gains rate.</li>
+      <li><code>w7.research.MaxRoll</code> : Research: Max roll.</li>
+      <li><code>w7.research.RollsPerDay</code> : Research: Rolls per day.</li>
+      <li><code>w7.research.MagnifiersOwned</code> : Research: Magnifiers owned.</li>
+      <li><code>w7.research.ResearchEXPrateObj</code> : Research: EXP rate object.</li>
+      <li><code>w7.research.ObservationInsightExpRate</code> : Research: Insight EXP rate.</li>
+      <li><code>w7.research.Kalei_MultiBase</code> : Research: Kaleidoscope base multi.</li>
+      <li><code>w7.research.TinyCogsPerDay</code> : Research: Tiny cogs per day.</li>
+      <li><code>w7.research.MSA_BonusRewards</code> : Research: MSA bonus rewards.</li>
+      <li><code>w7.research.SmallCogBonus</code> : Research: Small cog bonuses.</li>
+      <li><code>w7.research.SmallCogBonusTOTAL</code> : Research: Total small cog bonuses.</li>
+      </ul>
+      </details>
+- **`w7 glimbo`**: Glimbo cheats.
+      <details>
+      <summary>Config</summary>
+      <ul>
+      <li><code>w7.glimbo.Glimbo_Cost</code> : Glimbo: Glimbo cost. (lower is better).</li>
+      <li><code>w7.glimbo.GlimboDRmulti</code> : Glimbo: Drop rate multiplier.</li>
+      </ul>
+      </details>
 
 ---
 
