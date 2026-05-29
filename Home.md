@@ -36,6 +36,7 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>smith</code>: All crafting recipes by tab.</li>
       <li><code>chips</code>: Lab chip IDs and descriptions.</li>
       <li><code>jargems</code>: Jar gem IDs and descriptions.</li>
+      <li><code>eventshop</code>: Details on all event shop items.</li>
       <li><code>gga</code>: Lists every game attribute key available.</li>
       <li><code>nans</code>: Scans your save for corrupted (NaN) values.</li>
       </ul>
@@ -47,11 +48,13 @@ Here are the cheats and commands for the injector. You'll find what they do and 
 - **`bulk <type> [amount]`**: Drops a collection of items based on type.
 - **`nomore <regex>`**: Prevents specific items from dropping from monsters.
 - **`multiplestacks <name> <amount>`**: Sets how many stacks of an item to keep in chest.
+- **`qnty <inv|chest> <value>`**: Sets the quantity of the first inventory or chest slot.
 - **`jackpot`**: Triggers an arcade jackpot instantly.
 - **`daily`**: Resets daily shop limits.
 - **`noob [hp]`**: Sets your current character's HP (default 0).
 - **`cloudz`**: Blocks cloud saving.
 - **`chromedebug`**: Opens a Chrome debug console.
+- **`update`**: Checks for updates and installs the latest version.
 - **`keychain <stat>`**: Generates keychains with double max stats.
 - **`upstones <rng|use|misc>`**: Upgrade stone cheats for success rate, slot use, and mystery stone targeting.
 
@@ -457,6 +460,11 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>w5.holes.JarCollectibleBonus</code> : Sneaking: Jar collectible bonuses.</li>
       <li><code>w5.holes.JarEnchantChance</code> : Sneaking: Jar enchantment success chance.</li>
       <li><code>w5.holes.JarNewCollectibleChance</code> : Sneaking: New jar collectible discovery chance.</li>
+      <li><code>w5.holes.Cost_FountainUPG</code> : Fountain: Upgrade costs. (lower is better).</li>
+      <li><code>w5.holes.Fount_RoyalChance</code> : Fountain: Royal fill chance.</li>
+      <li><code>w5.holes.Fount_RoyalMulti</code> : Fountain: Royal fill multiplier.</li>
+      <li><code>w5.holes.Fount_MarblePerFill</code> : Fountain: Marble per fill.</li>
+      <li><code>w5.holes.Fount_MarbleizeCost</code> : Fountain: Marbleize cost. (lower is better).</li>
       </ul>
       </details>
 
@@ -645,6 +653,21 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>w7.gallery.InitializeTrophyBonuses</code> : Gallery: Logic for initializing trophy bonuses.</li>
       <li><code>w7.gallery.InitializeNametagBonuses</code> : Gallery: Logic for initializing nametag bonuses.</li>
       <li><code>w7.gallery.PodiumsOwned_Lv4</code> : Gallery: Level 4 podiums owned (max 19).</li>
+      </ul>
+      </details>
+
+- **`w7 sushi`**: Cheats for the sushi minigame (level requirements, costs, fuel, xp).
+      <details>
+      <summary>Config</summary>
+      <ul>
+      <li><code>w7.sushi.UpgLvREQ</code> : Sushi: Upgrade level requirements. (lower is better).</li>
+      <li><code>w7.sushi.UpgCost</code> : Sushi: Upgrade costs. (lower is better).</li>
+      <li><code>w7.sushi.FuelCost</code> : Sushi: Fuel costs. (lower is better).</li>
+      <li><code>w7.sushi.FuelGen</code> : Sushi: Fuel generation.</li>
+      <li><code>w7.sushi.FuelCap</code> : Sushi: Fuel capacity.</li>
+      <li><code>w7.sushi.CurrencyperHR</code> : Sushi: Currency per hour.</li>
+      <li><code>w7.sushi.KnowledgeXP_req</code> : Sushi: Knowledge XP requirements. (lower is better).</li>
+      <li><code>w7.sushi.KnowledgeXP_multi</code> : Sushi: Knowledge XP multiplier.</li>
       </ul>
       </details>
 
@@ -847,6 +870,16 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       </ul>
       </details>
 
+- **`wide bigmodel`**: Sets all player model sizes on spawn.
+      <details>
+      <summary>Config</summary>
+      <ul>
+      <li><code>wide.bigmodel</code> : Sets player model scale factor.</li>
+      </ul>
+      </details>
+
+- **`wide cardpassive`**: All cards always give passive bonuses.
+
 - **`wide eventitems`**: Unlimited event item drops.
 - **`wide autoloot`**: Automatically loots everything on the map.
       <details>
@@ -915,6 +948,10 @@ Here are the cheats and commands for the injector. You'll find what they do and 
 - **`minigame darts`**: Darts minigame cheat.
 - **`minigame wisdom`**: Wisdom Monument minigame cheat.
 - **`minigame scratch`**: Event Scratch minigame cheat.
+- **`minigame minehead`**: Minehead minigame visual reveal cheat.
+- **`minigame log`**: Gaming log minigame card reveal cheat.
+- **`minigame valentine`**: Valentine chocolate minigame cheat.
+- **`minigame goldrush`**: Gold pot rush ball drop speed cheat.
 
 ---
 
@@ -982,10 +1019,16 @@ These can break your save or get you banned quickly. **Back up your save first.*
   - `wipe invlocked`: Wipes only non-locked inventory slots.
   - `wipe chips`: Wipes lab chips storage.
   - `wipe jargems`: Wipes jar gems storage.
+  - `wipe legends`: Wipes legend talents.
+  - `wipe prisma`: Wipes prisma bubbles.
+  - `wipe exalted`: Wipes exalted stamps.
+  - `wipe sumdoubler`: Wipes summoning doublers.
+  - `wipe exp [skill_name|all]`: Resets corrupted skill XP to 0.
 - **`chng <code>`**: Executes raw Javascript in the game engine.
 - **`equipall`**: Lets you equip any item regardless of requirements.
 - **`fix_save <attr>`**: Dumps a game attribute to memory.
 - **`fix_write <attr>`**: Writes a saved attribute back to the game.
+- **`fix_magnifier`**: Fixes magnifier data.
 
 ---
 
