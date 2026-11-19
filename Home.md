@@ -469,6 +469,9 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       </details>
 
 - **`w5 jargems <name> <amt>`**: Spawns jar gems.
+- **`w5 lantern`**: Removes the daily limit on Blinding Lantern uses.
+- **`w5 lanternreset`**: Sets today's Blinding Lantern uses (12 per day) back to 0.
+- **`w5 skillcaverns`**: Removes the daily limit on skilling cavern nodes.
 
 ### World 6
 
@@ -613,6 +616,7 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>w6.sneaksymbol.SneakSymbolChanceBase</code> : Sneaking: Base chance for Sneak Symbol procs.</li>
       </ul>
       </details>
+- **`w6 royal`**: Royal Guardian cheats. By default: double statue upgrade odds and statue bonus, free statue upgrades, half-price armory upgrades, double rat damage and parchment drops. Each value can be changed under `w6.royal` in the config.
 
 ### World 7
 
@@ -790,6 +794,8 @@ Here are the cheats and commands for the injector. You'll find what they do and 
       <li><code>w7.glimbo.GlimboDRmulti</code> : Glimbo: Drop rate multiplier.</li>
       </ul>
       </details>
+- **`w7 jelly`**: Jelly Operator cheats. By default: half upgrade costs and cell EXP needed, no upgrade level requirement, and double daily tries, blood cells, cell damage, cell speed and EXP. Change them under `w7.jelly` in the config.
+- **`w7 menagerie`**: Luminous Menagerie cheats. By default: double Lumi gain and Scurge EXP, half Pink and Silver Jelly costs and Scurge EXP needed. Change them under `w7.menagerie` in the config.
 
 ---
 
@@ -933,6 +939,9 @@ Here are the cheats and commands for the injector. You'll find what they do and 
 - **`wide noanim`**: Disables game animations.
 - **`wide guildpoints`**: Adds 1200 points to your guild.
 - **`wide cardcopy`**: Syncs your current card set across all characters.
+- **`wide storagecap`**: Removes the cap on storage stacks. The Atom Collider stops converting while it's on.
+- **`wide autoboss`**: Reloads a boss map automatically after you defeat its boss.
+- **`wide votebonus`**: Turns on every Ballot and Meritocracy bonus.
 
 ---
 
@@ -952,6 +961,7 @@ Here are the cheats and commands for the injector. You'll find what they do and 
 - **`minigame log`**: Gaming log minigame card reveal cheat.
 - **`minigame valentine`**: Valentine chocolate minigame cheat.
 - **`minigame goldrush`**: Gold pot rush ball drop speed cheat.
+- **`minigame instawheel`**: Spins the event wheel instantly, without changing the odds.
 
 ---
 
